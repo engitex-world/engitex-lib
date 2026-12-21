@@ -27,6 +27,7 @@ export type PlaneamentoMaquinaResponse = {
   maquinaId: number;
   nome: string;
   codigo: string;
+  grupo: MaquinaGrupo;
   estado: MaquinaEstado;
   faseEmExecucao?: PlaneamentoFaseCard;
   fila: PlaneamentoFaseCard[];
